@@ -1,0 +1,17 @@
+# 忽略临时文件和系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# 忽略本地开发文件
+.env
+.local
+.vscode/
+
+# 忽略大文件
+*.zip
+*.tar.gz
+
+# 忽略技能源文件（如果不想上传原始素材）
+references/sources/
