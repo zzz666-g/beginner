@@ -14,13 +14,13 @@
 
 ### 通过npx skills安装
 ```bash
-npx skills add [你的GitHub用户名]/kongzi-perspective
+npx skills add zzz666-g/beginner
 ```
 
 ### 手动安装
 1. 克隆仓库到本地技能目录：
 ```bash
-git clone https://github.com/[你的GitHub用户名]/kongzi-perspective.git ~/.claude/skills/kongzi-perspective
+git clone https://github.com/zzz666-g/beginner.git ~/.claude/skills/kongzi-perspective
 ```
 
 2. 安装到指定Agent：
@@ -84,5 +84,5 @@ MIT License
 ## 致谢
 
 - 技能生成：[女娲造人术](https://github.com/alchaincyf/nuwa-skill)
-- 创建者：[你的名字]
+- 创建者：[zzz666-g](https://github.com/zzz666-g)
 - 灵感来源：孔子与儒家思想
