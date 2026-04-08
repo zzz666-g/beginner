@@ -1,4 +1,4 @@
-# 孔子视角技能 (Confucius Perspective Skill)
+# 孔子.skill (Confucius Perspective Skill)
 
 一个基于女娲造人术(Nuwa Skill)生成的孔子思维框架技能，让AI能够以孔子的视角分析问题、提供建议。
 
