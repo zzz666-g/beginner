@@ -51,6 +51,7 @@ kongzi-perspective/
 ├── SKILL.md              # 核心技能文件
 ├── README.md             # 本文件
 ├── .gitignore            # Git忽略文件
+├── LICENSE               # MIT许可证
 └── references/
     ├── research/         # 6个维度的深度调研
     │   ├── 01-writings.md
